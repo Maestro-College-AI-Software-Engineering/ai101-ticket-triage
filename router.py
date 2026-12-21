@@ -1,30 +1,34 @@
+# router.py
 import re
 
-KEYWORDS = {
-    "billing": {"invoice", "refund", "charge", "charged", "payment", "billing", "subscription", "receipt"},
-    "account": {"password", "login", "username", "account", "signup", "email"},
-    "technical": {"crash", "crashes", "crashed", "crashing", "error", "bug", "freeze", "broken"},
-}
+BILLING = {"invoice", "refund", "charge", "charged", "payment", "billing", "subscription", "receipt"}
+ACCOUNT = {"password", "login", "username", "account", "signup", "email"}
+TECHNICAL = {"crash", "crashes", "crashed", "crashing", "error", "bug", "freeze", "broken"}
 
 
 def route(text):
-    """Route text to a category by intersecting its words with each keyword set."""
+    """Router core: route(text) -> category."""
     words = set(re.findall(r"[a-z0-9']+", (text or "").lower()))
 
-    for category, keywords in KEYWORDS.items():
-        if words & keywords:
-            return category
-
-    # Account rule (AND): both "log" and "in" must appear
-    if "log" in words and "in" in words:
+    # Order: account is checked before billing because a user who can't log in
+    # can't fix a billing problem either, so access issues get handled first.
+    if words & ACCOUNT:
         return "account"
-
-    # Technical rule (OR)
-    if "slow" in words or "lag" in words or "laggy" in words or "stuck" in words:
+    elif "log" in words and "in" in words:                    # AND rule
+        return "account"
+    elif "cancel" in words and "order" not in words:          # NOT rule
+        return "account"
+    elif words & BILLING:
+        return "billing"
+    elif words & TECHNICAL:
         return "technical"
+    elif "slow" in words or "lag" in words or "laggy" in words or "stuck" in words:  # OR rule
+        return "technical"
+    else:
+        return "other-default"  # TEMPORARY: marks fall-through cases; change back to "other" later
 
-    # Account rule (NOT)
-    if "cancel" in words and "order" not in words:
-        return "account"
 
-    return "other"
+def predict(ticket):
+    """Wrapper: predict(ticket) -> route(ticket["text"])."""
+    return route(ticket["text"])
+

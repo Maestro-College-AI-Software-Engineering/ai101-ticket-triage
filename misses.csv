@@ -1,0 +1,137 @@
+id,channel,text,category,predicted,kind
+T005,web,The student discount code STUDY20 says it is invalid at checkout.,billing,other,fell through
+T006,mobile,why did u take $10 not $8,billing,other,fell through
+T007,mobile,pymt failed but $ left my acct,billing,other,fell through
+T009,mobile,code from ur email didnt work,billing,account,misrouted
+T011,web,I want to downgrade from Team to Pro. Will I get a prorated credit for the rest of the month?,billing,other,fell through
+T012,web,"When I export a note to PDF, the images are missing from the file.",technical,other,fell through
+T017,mobile,checkboxes keep unchecking,technical,other,fell through
+T018,mobile,still pending,account,other,fell through
+T019,mobile,"got it thru app store, want $ back",billing,other,fell through
+T020,web,I'm not receiving the one-time sign-in code by text message.,account,other,fell through
+T022,mobile,need proof of purchase for work,billing,other,fell through
+T023,mobile,"my bank blocked u, try again pls",billing,other,fell through
+T026,mobile,auto renew off?? still took it,billing,other,fell through
+T027,mobile,text overlapping on small screen,technical,other,fell through
+T030,web,Our finance team needs all invoices from January to June as PDFs.,billing,other,fell through
+T033,mobile,delete everything about me pls,account,other,fell through
+T035,mobile,how do i stop paying,billing,other,fell through
+T036,web,I want to change the name that appears when I share notes.,account,other,fell through
+T037,web,Numbered lists restart at 1 after every image.,technical,other,fell through
+T039,mobile,"lost my edits, went back to old version",technical,other,fell through
+T041,mobile,code not coming,account,other,fell through
+T043,web,I need to update the credit card on file because my old one expired.,billing,other,fell through
+T044,web,Voice typing stops after a few seconds in the web editor.,technical,other,fell through
+T050,web,Checkboxes in my to-do lists uncheck themselves after syncing.,technical,other,fell through
+T058,web,Version history is empty even though I've edited this note many times.,technical,other,fell through
+T059,web,I need to update my date of birth on my profile.,account,other,fell through
+T060,web,My notes are not syncing between my laptop and my phone. Changes on one never show up on the other.,technical,other,fell through
+T061,mobile,reminders dont go off anymore,technical,other,fell through
+T062,web,I lost my phone and can't get the two-factor code to sign in.,account,other,fell through
+T064,mobile,update cc info pls,billing,other,fell through
+T066,web,My security questions don't match what I remember.,account,other,fell through
+T067,mobile,hacked?? notes i didnt write,account,other,fell through
+T069,web,I'm a teacher. Is there an education price for classroom use?,billing,other,fell through
+T070,web,The trash won't empty. The button spins forever.,technical,other,fell through
+T082,mobile,freezes on android,technical,other,fell through
+T083,mobile,"didnt mean to buy the yearly one, can i get it back",billing,other,fell through
+T084,web,My team admin removed me. Can I get access to my notes back?,account,other,fell through
+T086,web,"There are two subscriptions on my card, one for each of my email addresses. Please cancel the older one.",billing,account,misrouted
+T087,mobile,took my money twice??,billing,other,fell through
+T088,mobile,how much is team,billing,other,fell through
+T089,mobile,phone and laptop dont match,technical,other,fell through
+T090,mobile,voice notes wont play,technical,other,fell through
+T091,web,"Reminders fire twice, once on my phone and once on my computer, an hour apart.",technical,other,fell through
+T093,web,Code blocks lose their indentation when I save.,technical,other,fell through
+T096,mobile,locked out,account,other,fell through
+T097,mobile,"trial ended and it just took $, didnt want it",billing,other,fell through
+T098,web,Is there a discount if we pay for two years upfront?,billing,other,fell through
+T101,mobile,"still not fixed, same thing as yesterday",technical,other,fell through
+T103,web,The desktop app says it is up to date but it's two versions behind the web.,technical,other,fell through
+T105,web,The web editor freezes for several seconds whenever I paste a table.,technical,other,fell through
+T107,mobile,suspended why,account,other,fell through
+T108,mobile,renewed w/o asking me,billing,other,fell through
+T109,web,"The formatting toolbar is missing in Firefox, but it works in Chrome.",technical,other,fell through
+T113,web,Special characters like é and ñ turn into question marks after I export.,technical,other,fell through
+T118,web,The calendar view shows reminders on the wrong day. I think it's a time zone issue.,technical,other,fell through
+T120,web,How do I remove my saved PayPal account and use a card instead?,billing,account,misrouted
+T121,mobile,can i pause for a bit,billing,other,fell through
+T123,web,The sidebar overlaps the note text on my small screen.,technical,other,fell through
+T128,mobile,yearly or monthly cheaper?,billing,other,fell through
+T129,web,I can't scroll to the bottom of long notes in Safari.,technical,other,fell through
+T130,mobile,how to turn off 2fa,account,other,fell through
+T131,web,I was double billed after upgrading from Pro to Team in the middle of the month.,billing,other,fell through
+T132,mobile,says wrong pw but i just changed it,account,other,fell through
+T133,mobile,handwriting not saving,technical,other,fell through
+T134,web,Reminders are not sending notifications anymore since the last update.,technical,other,fell through
+T135,mobile,pics upload sideways,technical,other,fell through
+T136,mobile,reset it but still cant get in,account,other,fell through
+T137,web,I got an alert about a sign-in from another country that wasn't me.,account,other,fell through
+T138,web,Links inside notes open in the same tab and I lose my work.,technical,other,fell through
+T139,mobile,cant add photos,technical,other,fell through
+T141,mobile,tags gone on phone,technical,other,fell through
+T143,mobile,otp not coming by text,account,other,fell through
+T144,mobile,want to go back to free,billing,other,fell through
+T146,web,I want to turn off two-factor authentication.,account,other,fell through
+T147,web,I was charged after my account was supposed to be on the free plan.,billing,account,misrouted
+T148,web,How much does it cost to add another seat to our Team plan?,billing,other,fell through
+T149,web,I get a sync conflict message on almost every note now.,technical,other,fell through
+T151,mobile,dark mode keeps turning off,technical,other,fell through
+T158,mobile,pls stop charging me,billing,other,fell through
+T159,web,The note editor jumps to the top every time autosave runs.,technical,other,fell through
+T160,web,The export to Word button does nothing when I click it.,technical,other,fell through
+T171,web,Notifications for comments in shared notebooks never arrive.,technical,other,fell through
+T176,web,The print option cuts off the bottom of every page.,technical,other,fell through
+T178,web,My notebooks are in a random order and the sort option doesn't save.,technical,other,fell through
+T179,web,The Remember me box doesn't keep me signed in.,account,other,fell through
+T180,web,Copying a note to another notebook creates an empty note.,technical,other,fell through
+T184,web,Search returns no results even for words I can see in my notes.,technical,other,fell through
+T187,mobile,kills my battery,technical,other,fell through
+T189,web,Emoji in note titles make the note impossible to open.,technical,other,fell through
+T193,web,I was promised a 30-day money-back guarantee. How do I claim it?,billing,other,fell through
+T195,web,"I got an email saying my payment failed, but my bank shows the money was taken.",billing,account,misrouted
+T196,mobile,"new phone, lost the auth app",account,other,fell through
+T197,web,The app won't open at all on my Windows laptop after the update. It shows the logo and closes.,technical,other,fell through
+T198,web,My profile picture won't update. It still shows the old one.,account,other,fell through
+T200,mobile,card declined but its fine??,billing,other,fell through
+T202,web,Some of my notes disappeared after the app updated last night.,technical,other,fell through
+T206,web,"Offline mode doesn't work. When I lose my connection, the app shows a blank screen.",technical,other,fell through
+T207,mobile,conflict msg on every note,technical,other,fell through
+T209,mobile,student price?,billing,other,fell through
+T211,mobile,logs me out randomly,technical,other,fell through
+T220,web,"Since yesterday every page shows ""Unable to connect to server"" even though my internet works.",technical,other,fell through
+T223,mobile,i stopped it but u still took $$,billing,other,fell through
+T227,web,"When two people edit the same note, one person's changes are overwritten.",technical,other,fell through
+T228,web,The auto-renewal email came after I had already been charged.,billing,account,misrouted
+T229,mobile,cant get in,account,other,fell through
+T231,web,"Every time I type a hashtag, the cursor jumps to the start of the line.",technical,other,fell through
+T233,mobile,still no $ back,billing,other,fell through
+T234,mobile,pdf missing pics,technical,other,fell through
+T235,mobile,not getting any alerts,technical,other,fell through
+T237,mobile,link expired,account,other,fell through
+T239,web,The dark mode setting resets to light mode every time I refresh the page.,technical,other,fell through
+T241,web,My handwritten notes from the tablet show up as blank pages on the web.,technical,other,fell through
+T245,mobile,keyboard covers the text,technical,other,fell through
+T246,mobile,scrolling glitchy,technical,other,fell through
+T247,web,Duplicate notes keep appearing after every sync.,technical,other,fell through
+T251,web,The promo code from your newsletter only took 10% off instead of 25%.,billing,other,fell through
+T255,web,"The spell checker underlines every word in my notes, even correct ones.",technical,other,fell through
+T259,web,Keyboard shortcuts stopped working in the editor.,technical,other,fell through
+T260,web,Please stop charging me. I deleted the app months ago.,billing,other,fell through
+T261,mobile,share button does nothing,technical,other,fell through
+T265,mobile,"i have 2, can u make them 1",account,other,fell through
+T270,mobile,everything gone after update!!,technical,other,fell through
+T272,web,My company card was charged for my personal account. Can you move the charge?,billing,account,misrouted
+T274,mobile,"forgot pw, nothing in my inbox",account,other,fell through
+T276,web,Tables in notes lose their column widths after syncing.,technical,other,fell through
+T279,web,Do you offer a nonprofit discount for the Team plan?,billing,other,fell through
+T282,mobile,no wifi = blank screen,technical,other,fell through
+T283,web,Pasting from Word brings in strange fonts I can't remove.,technical,other,fell through
+T286,web,Loading my notes takes over a minute. It used to be instant.,technical,other,fell through
+T287,web,Please cancel my Pro subscription at the end of the current billing period.,billing,account,misrouted
+T289,web,Importing notes from a ZIP file fails at 40% every time.,technical,other,fell through
+T292,mobile,wrong name showing,account,other,fell through
+T294,mobile,why euros,billing,other,fell through
+T296,web,Shared notebooks show old versions of notes to my teammates.,technical,other,fell through
+T298,mobile,someone else got in??,account,other,fell through
+T299,web,The note I was editing reverted to an older version and I lost an hour of work.,technical,other,fell through

@@ -1,6 +1,7 @@
 """Load the AI101 support tickets."""
 import csv
 from pathlib import Path
+from evaluate import accuracy
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 FILES = {"train": "tickets.csv", "test": "test_tickets.csv"}
@@ -22,5 +23,4 @@ if __name__ == "__main__":
     for split in FILES:
         tickets = load_tickets(split)
         print(f"{split}: {len(tickets)} tickets")
-    first = load_tickets("train")[0]
-    print("first training ticket:", first)
+    print("first training ticket:", load_tickets("train")[0])
